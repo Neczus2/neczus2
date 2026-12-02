@@ -3,7 +3,7 @@
 
 # Hi, I'm Kamil 👋
 
-### First-year Applied Computer Science student at Jagiellonian University.
+### Applied Computer Science student at Jagiellonian University.
 
 I treat university as a foundation for learning, while focusing on developing practical programming skills through personal projects. I enjoy building applications, solving problems, and understanding how things work under the hood.
 
